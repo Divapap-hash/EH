@@ -1,0 +1,20 @@
+{
+  "algorithm": "PPO",
+  "scenario": "scenario_a",
+  "timesteps": 10000,
+  "max_steps": 12,
+  "learning_rate": 0.0003,
+  "n_steps": 64,
+  "batch_size": 32,
+  "n_epochs": 10,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "ent_coef": 0.01,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "seed": 901,
+  "model_output": "models/ppo/ppo_scenario_a.zip",
+  "training_csv": "results/ppo/ppo_training_rewards_scenario_a.csv",
+  "reward_curve": "results/ppo/ppo_reward_curve_scenario_a.png"
+}

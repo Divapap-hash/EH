@@ -1,0 +1,1 @@
+pip 26.1 from /home/diva/eh-rl-microservices/.venv/lib/python3.12/site-packages/pip (python 3.12)

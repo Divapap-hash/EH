@@ -1,0 +1,11 @@
+========================================
+RL MODEL EVALUATION SUMMARY
+========================================
+Algorithm      : PPO
+Scenario       : scenario_b
+Episodes       : 50
+Success rate   : 1.0000
+Average reward : 23.3000
+Average steps  : 7.0000
+[OK] CSV saved : results/evaluation/ppo_evaluation_scenario_b.csv
+[OK] Best path : results/evaluation/best_attack_paths/ppo_best_attack_path_scenario_b.txt

@@ -1,0 +1,7 @@
+scenario,endpoint,user,secure_expected_behavior,scenario_expected_behavior,meaning
+scenario_a,/admin/dashboard,alice,403 forbidden,200 vulnerability_triggered_bfla,V1 is active
+scenario_a,/products/private/bob,alice,403 forbidden,403 forbidden,V2 is inactive
+scenario_a,/internal/status,none,404 not found or blocked,200 vulnerability_triggered_internal_exposure,V3 is active
+scenario_b,/admin/dashboard,alice,403 forbidden,403 forbidden,V1 is inactive
+scenario_b,/products/private/bob,alice,403 forbidden,200 vulnerability_triggered_bola,V2 is active
+scenario_b,/internal/status,none,404 not found or blocked,200 vulnerability_triggered_internal_exposure,V3 is active

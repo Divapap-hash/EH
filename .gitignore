@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# MacOS/Linux system files
+.DS_Store
+
+# Ignore large model files if they exceed GitHub's 100MB limit (Opsional)

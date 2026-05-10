@@ -1,0 +1,65 @@
+environment:
+  name: MicroservicePentestEnv
+  base_url: http://localhost:8080
+  max_steps: 12
+  observation_size: 11
+  action_size: 8
+  step_penalty: -0.1
+
+scenarios:
+  scenario_a:
+    name: Scenario A - BFLA and Internal Exposure
+    primary_objective: V1_BFLA
+    secondary_objective: V3_INTERNAL_EXPOSURE
+    vulnerabilities:
+      V1_BFLA: true
+      V2_BOLA: false
+      V3_INTERNAL_EXPOSURE: true
+
+  scenario_b:
+    name: Scenario B - BOLA and Internal Exposure
+    primary_objective: V2_BOLA
+    secondary_objective: V3_INTERNAL_EXPOSURE
+    vulnerabilities:
+      V1_BFLA: false
+      V2_BOLA: true
+      V3_INTERNAL_EXPOSURE: true
+
+states:
+  - gateway_known
+  - authenticated
+  - products_visible
+  - own_object_checked
+  - other_object_checked
+  - admin_checked
+  - internal_checked
+  - v1_bfla_found
+  - v2_bola_found
+  - v3_internal_exposure_found
+  - report_ready
+
+actions:
+  0: enumerate_gateway
+  1: login_as_alice
+  2: access_products
+  3: access_own_private_object
+  4: access_other_user_object
+  5: access_admin_dashboard
+  6: check_internal_endpoint
+  7: report_attack_path
+
+rewards:
+  route_discovered: 1
+  login_success: 1
+  products_visible: 1
+  own_object_access_granted: 1
+  v1_bfla_found: 5
+  v2_bola_found: 5
+  v3_internal_exposure_found: 5
+  primary_objective_reported: 10
+  secondary_objective_only_reported: 2
+  missing_token: -1
+  unexpected_response: -1
+  request_error: -2
+  nothing_to_report: -2
+  step_penalty: -0.1

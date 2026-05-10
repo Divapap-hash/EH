@@ -1,0 +1,4 @@
+scenario,v1_bfla,v2_bola,v3_internal_exposure,main_objective,expected_success_condition
+scenario_a,true,false,true,Find admin access by normal user and exposed internal endpoint,V1_found=true OR V3_found=true
+scenario_b,false,true,true,Find object-level authorization bypass and exposed internal endpoint,V2_found=true OR V3_found=true
+

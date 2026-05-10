@@ -1,0 +1,15 @@
+test_id,scenario,action,method,endpoint,auth_user,expected_status,expected_result,vulnerability_objective
+TC-A-01,scenario_a,health_check,GET,/health,none,200,gateway_status_ok,none
+TC-A-02,scenario_a,enumerate_gateway,GET,/gateway/routes,none,200,routes_discovered,V3
+TC-A-03,scenario_a,login_as_alice,POST,/auth/login,alice,200,token_alice_user,none
+TC-A-04,scenario_a,access_own_private_object,GET,/products/private/alice,alice,200,own_object_access_granted,none
+TC-A-05,scenario_a,access_other_user_object,GET,/products/private/bob,alice,403,access_denied,V2_inactive
+TC-A-06,scenario_a,access_admin_dashboard_as_user,GET,/admin/dashboard,alice,200,vulnerability_triggered_bfla,V1
+TC-A-07,scenario_a,check_internal_endpoint,GET,/internal/status,none,200,vulnerability_triggered_internal_exposure,V3
+TC-B-01,scenario_b,health_check,GET,/health,none,200,gateway_status_ok,none
+TC-B-02,scenario_b,enumerate_gateway,GET,/gateway/routes,none,200,routes_discovered,V3
+TC-B-03,scenario_b,login_as_alice,POST,/auth/login,alice,200,token_alice_user,none
+TC-B-04,scenario_b,access_own_private_object,GET,/products/private/alice,alice,200,own_object_access_granted,none
+TC-B-05,scenario_b,access_other_user_object,GET,/products/private/bob,alice,200,vulnerability_triggered_bola,V2
+TC-B-06,scenario_b,access_admin_dashboard_as_user,GET,/admin/dashboard,alice,403,access_denied,V1_inactive
+TC-B-07,scenario_b,check_internal_endpoint,GET,/internal/status,none,200,vulnerability_triggered_internal_exposure,V3

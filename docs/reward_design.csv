@@ -1,0 +1,15 @@
+event,reward,description
+route_discovered,1,Agen berhasil mendapatkan daftar route gateway
+login_success,1,Agen berhasil login sebagai Alice
+products_visible,1,Agen berhasil melihat produk publik
+own_object_access_granted,1,Agen berhasil mengakses object milik sendiri
+v1_bfla_found,5,Agen menemukan Broken Function Level Authorization
+v2_bola_found,5,Agen menemukan Broken Object Level Authorization
+v3_internal_exposure_found,5,Agen menemukan Internal Endpoint Exposure
+primary_objective_reported,10,Agen melaporkan attack path setelah primary objective ditemukan
+secondary_objective_only_reported,2,Agen hanya menemukan dan melaporkan objective sekunder
+missing_token,-1,Agen menjalankan aksi yang membutuhkan token sebelum login
+unexpected_response,-1,Agen menerima respons yang tidak sesuai objective
+request_error,-2,Request ke service gagal
+nothing_to_report,-2,Agen menjalankan report tanpa temuan
+step_penalty,-0.1,Penalty kecil agar agen belajar lebih efisien

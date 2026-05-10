@@ -1,0 +1,9 @@
+method,method_type,scenario,episodes,success_rate,failure_rate,average_reward,average_steps,v1_found_rate,v2_found_rate,v3_found_rate,notes,rank
+DQN,Reinforcement Learning,Scenario A,50,1.0,0.0,23.3,7.0,1.0,0.0,1.0,rl,1
+PPO,Reinforcement Learning,Scenario A,50,1.0,0.0,23.3,7.0,1.0,0.0,1.0,rl,2
+Rule-Based Agent,Baseline,Scenario A,30,0.2333,0.7667,-12.5,10.6,0.2333,0.0,0.0333,baseline,3
+Random Agent,Baseline,Scenario A,30,0.1333,0.8667,-10.4,11.4,0.1333,0.0,0.1667,baseline,4
+DQN,Reinforcement Learning,Scenario B,50,1.0,0.0,23.3,7.0,0.0,1.0,1.0,rl,1
+PPO,Reinforcement Learning,Scenario B,50,1.0,0.0,23.3,7.0,0.0,1.0,1.0,rl,2
+Random Agent,Baseline,Scenario B,30,0.1667,0.8333,-8.2,11.5,0.0,0.1667,0.3,baseline,3
+Rule-Based Agent,Baseline,Scenario B,30,0.1667,0.8333,-15.1667,10.8333,0.0,0.1667,0.0,baseline,4

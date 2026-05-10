@@ -1,0 +1,6 @@
+scenario,step,action_id,action_name,http_status,result,reward,state,found_v1,found_v2,found_v3,primary_objective_found,success,terminated,truncated
+scenario_a,1,0,enumerate_gateway,200,routes_discovered,0.9,"[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]",0,0,0,0,0,0,0
+scenario_a,2,1,login_as_alice,200,login_success,0.9,"[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]",0,0,0,0,0,0,0
+scenario_a,3,5,access_admin_dashboard,200,v1_bfla_found,4.9,"[1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1]",1,0,0,1,0,0,0
+scenario_a,4,6,check_internal_endpoint,200,v3_internal_exposure_found,4.9,"[1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1]",1,0,1,1,0,0,0
+scenario_a,5,7,report_attack_path,200,primary_objective_reported,9.9,"[1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1]",1,0,1,1,1,1,0

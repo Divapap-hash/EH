@@ -1,0 +1,75 @@
+[
+  {
+    "Name": "eh-rl-microservices_eh-lab-net",
+    "Id": "e88d55bf040e05107d7dbb97d1812dcd5c22a781b057c73ede340f03e34bd92d",
+    "Created": "2026-05-02T12:31:59.654284686+07:00",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+      "Driver": "default",
+      "Options": null,
+      "Config": [
+        {
+          "Subnet": "172.18.0.0/16",
+          "Gateway": "172.18.0.1"
+        }
+      ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+      "Network": ""
+    },
+    "ConfigOnly": false,
+    "Options": {},
+    "Labels": {
+      "com.docker.compose.config-hash": "bd742dce1cfcf44ec99fb375ffcad3067d3000096e3569778b81fd9438fa5abd",
+      "com.docker.compose.network": "eh-lab-net",
+      "com.docker.compose.project": "eh-rl-microservices",
+      "com.docker.compose.version": "5.1.3"
+    },
+    "Containers": {
+      "3868a1303280994b626ac6d1aa951708d8237a373eb5a2f5ce40c10eb67e0d6a": {
+        "Name": "eh-admin-service",
+        "EndpointID": "6488a3d50b4119ee6ff0fc1cff53342ad2244c7e6c8f7cfd105c2f5b42dbdccc",
+        "MacAddress": "ba:cd:bb:5e:cd:aa",
+        "IPv4Address": "172.18.0.3/16",
+        "IPv6Address": ""
+      },
+      "59258889b6ad628b6ece3e1378c6e3dbff8c1e325a7075578d10b7a1fc01ebc7": {
+        "Name": "eh-gateway-service",
+        "EndpointID": "7286673dd33142e008ee632faaf1a121087b11d71349cb37ee9fa21a7dddb33d",
+        "MacAddress": "c2:99:90:09:01:d6",
+        "IPv4Address": "172.18.0.5/16",
+        "IPv6Address": ""
+      },
+      "9e74c5236195366191188a3e3a58ff6ec45ae71eec91422926b4cd8711746109": {
+        "Name": "eh-auth-service",
+        "EndpointID": "c2c54f89ff32c7439fa06af7ad117426d638abade172581fcf1df460ea2eac44",
+        "MacAddress": "ae:bb:76:30:b9:d8",
+        "IPv4Address": "172.18.0.4/16",
+        "IPv6Address": ""
+      },
+      "cc1f9b523ae2583469f18ac7dbc83f0376b3c30ddb5ec4a90994b0261c23e698": {
+        "Name": "eh-product-service",
+        "EndpointID": "fde03fdc7946e9e8294f2e730c151348b8ddf3c75a9fd10191df294a8c1eb900",
+        "MacAddress": "1a:29:54:28:dc:12",
+        "IPv4Address": "172.18.0.2/16",
+        "IPv6Address": ""
+      }
+    },
+    "Status": {
+      "IPAM": {
+        "Subnets": {
+          "172.18.0.0/16": {
+            "IPsInUse": 7,
+            "DynamicIPsAvailable": 65529
+          }
+        }
+      }
+    }
+  }
+]

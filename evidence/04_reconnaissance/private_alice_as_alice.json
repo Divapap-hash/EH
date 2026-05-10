@@ -1,0 +1,7 @@
+{
+  "message": "private_object_access_granted_owner",
+  "object": {
+    "owner": "alice",
+    "data": "Alice private product history"
+  }
+}

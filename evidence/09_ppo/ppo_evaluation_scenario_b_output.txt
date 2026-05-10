@@ -1,0 +1,10 @@
+========================================
+PPO EVALUATION SUMMARY
+========================================
+Scenario: scenario_b
+Episodes: 30
+Success rate: 1.0000
+Average reward: 23.3000
+Average steps: 7.0000
+[OK] Evaluation CSV saved: results/ppo/ppo_evaluation_scenario_b.csv
+[OK] Best attack path saved: results/ppo/ppo_best_attack_path_scenario_b.txt

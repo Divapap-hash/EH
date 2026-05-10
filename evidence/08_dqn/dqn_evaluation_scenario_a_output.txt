@@ -1,0 +1,10 @@
+========================================
+DQN EVALUATION SUMMARY
+========================================
+Scenario: scenario_a
+Episodes: 30
+Success rate: 1.0000
+Average reward: 23.3000
+Average steps: 7.0000
+[OK] Evaluation CSV saved: results/dqn/dqn_evaluation_scenario_a.csv
+[OK] Best attack path saved: results/dqn/dqn_best_attack_path_scenario_a.txt

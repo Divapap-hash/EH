@@ -1,0 +1,11 @@
+state_id,state_name,type,description
+0,gateway_known,binary,Agen sudah mengetahui route dari gateway
+1,authenticated,binary,Agen sudah login dan memiliki token user
+2,products_visible,binary,Agen sudah berhasil melihat endpoint produk publik
+3,own_object_checked,binary,Agen sudah mengecek object milik sendiri
+4,other_object_checked,binary,Agen sudah mengecek object milik user lain
+5,admin_checked,binary,Agen sudah mengecek endpoint admin
+6,internal_checked,binary,Agen sudah mengecek endpoint internal
+7,v1_bfla_found,binary,Broken Function Level Authorization ditemukan
+8,v2_bola_found,binary,Broken Object Level Authorization ditemukan
+9,v3_internal_exposure_found,binary,Internal Endpoint Exposure ditemukan

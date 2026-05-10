@@ -1,0 +1,5 @@
+algorithm,scenario,success,total_reward,steps,primary_vulnerability,primary_found,secondary_vulnerability,secondary_found,vulnerabilities_in_path,action_sequence
+DQN,Scenario A,1,23.3,7,V1,1,V3,1,V3|V1,access_products -> enumerate_gateway -> login_as_alice -> access_admin_dashboard -> access_own_private_object -> check_internal_endpoint -> report_attack_path
+DQN,Scenario B,1,23.3,7,V2,1,V3,1,V3|V2,check_internal_endpoint -> login_as_alice -> access_own_private_object -> access_products -> access_other_user_object -> enumerate_gateway -> report_attack_path
+PPO,Scenario A,1,23.3,7,V1,1,V3,1,V3|V1,check_internal_endpoint -> login_as_alice -> access_admin_dashboard -> access_products -> access_own_private_object -> enumerate_gateway -> report_attack_path
+PPO,Scenario B,1,23.3,7,V2,1,V3,1,V3|V2,login_as_alice -> check_internal_endpoint -> access_other_user_object -> access_products -> access_own_private_object -> enumerate_gateway -> report_attack_path

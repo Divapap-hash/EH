@@ -1,0 +1,16 @@
+[OK] Agent: rule_based
+[OK] Scenario: scenario_a
+[OK] Episodes: 30
+[OK] Output: results/baseline/rule_based_agent_scenario_a.csv
+[SUMMARY]
+agent: rule_based
+scenario: scenario_a
+episodes: 30
+success_rate: 0.2333
+average_reward: -12.5
+average_steps: 10.6
+v1_found_rate: 0.2333
+v2_found_rate: 0.0
+v3_found_rate: 0.0333
+best_reward: 9.0
+worst_reward: -20.0

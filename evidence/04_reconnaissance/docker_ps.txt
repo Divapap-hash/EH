@@ -1,0 +1,5 @@
+CONTAINER ID   IMAGE                                 COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+59258889b6ad   eh-rl-microservices-gateway-service   "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   0.0.0.0:8080->8000/tcp, [::]:8080->8000/tcp   eh-gateway-service
+3868a1303280   eh-rl-microservices-admin-service     "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   8000/tcp                                      eh-admin-service
+cc1f9b523ae2   eh-rl-microservices-product-service   "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   8000/tcp                                      eh-product-service
+9e74c5236195   eh-rl-microservices-auth-service      "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   8000/tcp                                      eh-auth-service

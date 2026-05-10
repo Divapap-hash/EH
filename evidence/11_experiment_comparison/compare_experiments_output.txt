@@ -1,0 +1,5 @@
+[OK] Markdown summary saved to results/comparison/comparison_summary.md
+[OK] Comparison table saved to results/comparison/comparison_table.csv
+[OK] Ranked table saved to results/comparison/comparison_ranked.csv
+[OK] Winner table saved to results/comparison/scenario_winner_summary.csv
+[OK] Files copied to evidence/11_experiment_comparison

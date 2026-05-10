@@ -1,0 +1,8 @@
+=== 1. Health Check ===
+
+=== 2. Login Alice ===
+Alice Token: 
+
+=== 3. Alice Access Admin Dashboard ===
+
+=== 4. Internal Status Exposure ===

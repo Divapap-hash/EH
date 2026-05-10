@@ -1,0 +1,5 @@
+method,scenario,episodes,success_rate,average_reward,average_steps,v1_found_rate,v2_found_rate,v3_found_rate,best_reward,worst_reward
+random,scenario_a,30,0.1333,-10.4,11.4,0.1333,0.0,0.1667,25.0,-22.0
+random,scenario_b,30,0.1667,-8.2,11.5,0.0,0.1667,0.3,19.0,-22.0
+rule_based,scenario_a,30,0.2333,-12.5,10.6,0.2333,0.0,0.0333,9.0,-20.0
+rule_based,scenario_b,30,0.1667,-15.1667,10.8333,0.0,0.1667,0.0,9.0,-20.0

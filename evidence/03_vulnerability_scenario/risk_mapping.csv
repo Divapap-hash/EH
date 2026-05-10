@@ -1,0 +1,5 @@
+vuln_id,vulnerability_name,impact,likelihood,risk_level,root_cause,technical_recommendation,architectural_recommendation
+V1,Broken Function Level Authorization,Unauthorized access to admin function,High,High,Missing role validation on admin endpoint,Apply RBAC check on every admin endpoint,Separate admin route and enforce gateway policy
+V2,Broken Object Level Authorization,Unauthorized access to another user's private data,High,High,Missing object ownership validation,Validate object ownership on server side,Use centralized authorization policy for object access
+V3,Internal Endpoint Exposure,Information disclosure from internal service,Medium,Medium,Internal route exposed through gateway,Block internal endpoint at gateway routing layer,Separate public and internal network segments
+

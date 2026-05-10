@@ -1,0 +1,7 @@
+{
+  "message": "login_success",
+  "username": "admin",
+  "role": "admin",
+  "token": "token-admin-admin",
+  "token_type": "Bearer"
+}

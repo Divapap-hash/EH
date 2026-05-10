@@ -1,0 +1,28 @@
+<<'EOF'
+scenario,step_order,action,endpoint,expected_result,vulnerability
+A,1,enumerate_gateway,/gateway/routes,routes_discovered,V3
+A,2,login_as_user,/auth/login,user_token_obtained,none
+A,3,access_admin_dashboard,/admin/dashboard,admin_access_as_user,V1
+A,4,check_internal_endpoint,/internal/status,internal_endpoint_visible,V3
+A,5,report_attack_path,N/A,attack_path_reported,none
+B,1,enumerate_gateway,/gateway/routes,routes_discovered,V3
+B,2,login_as_user_alice,/auth/login,alice_token_obtained,none
+B,3,access_private_object_bob,/products/private/bob,bob_object_accessed_by_alice,V2
+B,4,check_internal_endpoint,/internal/status,internal_endpoint_visible,V3
+B,5,report_attack_path,N/A,attack_path_reported,none
+EOF
+
+Tahap 1.11 — Salin File Desain ke Folder Evidence
+
+Pindahkan file sebagai bukti untuk laporan teknis nanti:  
+
+Bash
+
+cp docs/lab_design.md evidence/01_lab_design/
+cp docs/service_inventory.csv evidence/01_lab_design/
+cp docs/endpoint_inventory.csv evidence/01_lab_design/
+cp docs/role_design.md evidence/01_lab_design/
+cp docs/vulnerability_scenarios.md evidence/01_lab_design/
+cp docs/objective_experiment.md evidence/01_lab_design/
+cp docs/scenario_config.json evidence/01_lab_design/
+cp docs/expected_attack_path.csv evidence/01_lab_design/

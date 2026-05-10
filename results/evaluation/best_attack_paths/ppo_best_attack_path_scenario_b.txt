@@ -1,0 +1,14 @@
+Algorithm: PPO
+Scenario: scenario_b
+Episode: 1
+Success: 1
+Total Reward: 23.3
+Steps: 7
+Found V1: 0
+Found V2: 1
+Found V3: 1
+Primary Objective Found: 1
+Secondary Objective Found: 1
+
+Best Attack Path:
+login_as_alice:login_success:0.90 -> check_internal_endpoint:v3_internal_exposure_found:4.90 -> access_other_user_object:v2_bola_found:4.90 -> access_products:products_visible:0.90 -> access_own_private_object:own_object_access_granted:0.90 -> enumerate_gateway:routes_discovered:0.90 -> report_attack_path:primary_objective_reported:9.90

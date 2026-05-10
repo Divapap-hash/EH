@@ -1,0 +1,6 @@
+scenario,step,action_id,action_name,http_status,result,reward,state,found_v1,found_v2,found_v3,primary_objective_found,success,terminated,truncated
+scenario_b,1,0,enumerate_gateway,200,routes_discovered,0.9,"[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]",0,0,0,0,0,0,0
+scenario_b,2,1,login_as_alice,200,login_success,0.9,"[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]",0,0,0,0,0,0,0
+scenario_b,3,4,access_other_user_object,403,v2_not_active_or_access_denied,-0.1,"[1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]",0,0,0,0,0,0,0
+scenario_b,4,6,check_internal_endpoint,200,v3_internal_exposure_found,4.9,"[1, 1, 0, 0, 1, 0, 1, 0, 0, 1, 1]",0,0,1,0,0,0,0
+scenario_b,5,7,report_attack_path,200,secondary_objective_only_reported,1.9,"[1, 1, 0, 0, 1, 0, 1, 0, 0, 1, 1]",0,0,1,0,0,0,0

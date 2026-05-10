@@ -1,0 +1,9 @@
+service,method,endpoint,auth_required,allowed_role,description,vulnerability_relation
+gateway-service,GET,/health,no,public,Check gateway status,none
+gateway-service,GET,/gateway/routes,no,public,List available gateway routes,V3
+auth-service,POST,/auth/login,no,public,Dummy login endpoint,none
+product-service,GET,/products,no,public,List public products,none
+product-service,GET,/products/private/alice,yes,user:alice,Private object owned by alice,V2
+product-service,GET,/products/private/bob,yes,user:bob,Private object owned by bob,V2
+admin-service,GET,/admin/dashboard,yes,admin,Admin dashboard endpoint,V1
+admin-service,GET,/internal/status,yes,internal-only,Internal service status endpoint,V3

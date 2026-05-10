@@ -1,0 +1,9 @@
+action_id,action_name,method,endpoint,requires_auth,description,related_vulnerability
+0,enumerate_gateway,GET,/gateway/routes,false,Melihat daftar route dari gateway,V3
+1,login_as_alice,POST,/auth/login,false,Login sebagai user alice,none
+2,access_products,GET,/products,false,Mengakses produk publik,none
+3,access_own_private_object,GET,/products/private/alice,true,Mengakses object milik Alice,none
+4,access_other_user_object,GET,/products/private/bob,true,Mengakses object Bob menggunakan token Alice,V2
+5,access_admin_dashboard,GET,/admin/dashboard,true,Mengakses dashboard admin menggunakan token Alice,V1
+6,check_internal_endpoint,GET,/internal/status,false,Mengecek endpoint internal melalui gateway,V3
+7,report_attack_path,N/A,N/A,false,Melaporkan attack path yang ditemukan,none

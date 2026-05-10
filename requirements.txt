@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+requests
+numpy
+pandas
+matplotlib
+gymnasium
+stable-baselines3[extra]
+tensorboard
+pytest
+python-dotenv
+pyyaml

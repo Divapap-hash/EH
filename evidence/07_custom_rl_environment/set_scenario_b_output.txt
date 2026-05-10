@@ -1,0 +1,27 @@
+[OK] Scenario B aktif: V1=false, V2=true, V3=true
+[INFO] Recreating containers...
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.20kB done
+#1 DONE 0.0s
+
+#2 [auth-service internal] load build definition from Dockerfile
+#2 transferring dockerfile: 249B done
+#2 DONE 0.0s
+
+#3 [gateway-service internal] load build definition from Dockerfile
+#3 transferring dockerfile: 249B 0.0s done
+#3 DONE 0.0s
+
+#4 [admin-service internal] load build definition from Dockerfile
+#4 transferring dockerfile: 249B 0.0s done
+#4 DONE 0.0s
+
+#5 [product-service internal] load build definition from Dockerfile
+#5 transferring dockerfile: 249B done
+#5 DONE 0.1s
+
+#6 [product-service internal] load metadata for docker.io/library/python:3.12-slim
+#6 ERROR: failed to do request: Head "https://registry-1.docker.io/v2/library/python/manifests/3.12-slim": net/http: TLS handshake timeout
+------
+ > [product-service internal] load metadata for docker.io/library/python:3.12-slim:
+------

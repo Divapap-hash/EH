@@ -1,0 +1,5 @@
+NETWORK ID     NAME                             DRIVER    SCOPE
+ed9c964fd8bc   bridge                           bridge    local
+e88d55bf040e   eh-rl-microservices_eh-lab-net   bridge    local
+f42a1e59c559   host                             host      local
+70892e2ea9c7   none                             null      local

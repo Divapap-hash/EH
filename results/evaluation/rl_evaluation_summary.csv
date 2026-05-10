@@ -1,0 +1,5 @@
+algorithm,scenario,episodes,success_rate,failure_rate,average_reward,average_steps,v1_found_rate,v2_found_rate,v3_found_rate,terminated_rate,truncated_rate,best_reward,worst_reward
+DQN,scenario_a,50,1.0,0.0,23.3,7.0,1.0,0.0,1.0,1.0,0.0,23.3,23.3
+DQN,scenario_b,50,1.0,0.0,23.3,7.0,0.0,1.0,1.0,1.0,0.0,23.3,23.3
+PPO,scenario_a,50,1.0,0.0,23.3,7.0,1.0,0.0,1.0,1.0,0.0,23.3,23.3
+PPO,scenario_b,50,1.0,0.0,23.3,7.0,0.0,1.0,1.0,1.0,0.0,23.3,23.3

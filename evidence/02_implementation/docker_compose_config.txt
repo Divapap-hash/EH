@@ -1,0 +1,65 @@
+name: eh-rl-microservices
+services:
+  admin-service:
+    build:
+      context: /home/diva/eh-rl-microservices/services/admin-service
+      dockerfile: Dockerfile
+    container_name: eh-admin-service
+    environment:
+      BFLA_ENABLED: "true"
+      INTERNAL_EXPOSURE_ENABLED: "true"
+      SCENARIO_NAME: scenario_a
+    networks:
+      eh-lab-net: null
+    restart: unless-stopped
+  auth-service:
+    build:
+      context: /home/diva/eh-rl-microservices/services/auth-service
+      dockerfile: Dockerfile
+    container_name: eh-auth-service
+    networks:
+      eh-lab-net: null
+    restart: unless-stopped
+  gateway-service:
+    build:
+      context: /home/diva/eh-rl-microservices/services/gateway-service
+      dockerfile: Dockerfile
+    container_name: eh-gateway-service
+    depends_on:
+      admin-service:
+        condition: service_started
+        required: true
+      auth-service:
+        condition: service_started
+        required: true
+      product-service:
+        condition: service_started
+        required: true
+    environment:
+      ADMIN_SERVICE_URL: http://admin-service:8000
+      AUTH_SERVICE_URL: http://auth-service:8000
+      PRODUCT_SERVICE_URL: http://product-service:8000
+      SCENARIO_NAME: scenario_a
+    networks:
+      eh-lab-net: null
+    ports:
+      - mode: ingress
+        target: 8000
+        published: "8080"
+        protocol: tcp
+    restart: unless-stopped
+  product-service:
+    build:
+      context: /home/diva/eh-rl-microservices/services/product-service
+      dockerfile: Dockerfile
+    container_name: eh-product-service
+    environment:
+      BOLA_ENABLED: "false"
+      SCENARIO_NAME: scenario_a
+    networks:
+      eh-lab-net: null
+    restart: unless-stopped
+networks:
+  eh-lab-net:
+    name: eh-rl-microservices_eh-lab-net
+    driver: bridge

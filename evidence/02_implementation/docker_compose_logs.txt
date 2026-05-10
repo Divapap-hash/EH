@@ -1,0 +1,55 @@
+eh-product-service  | INFO:     Started server process [1]
+eh-product-service  | INFO:     Waiting for application startup.
+eh-product-service  | INFO:     Application startup complete.
+eh-product-service  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+eh-product-service  | INFO:     172.18.0.5:35318 - "GET /products HTTP/1.1" 200 OK
+eh-product-service  | INFO:     172.18.0.5:56426 - "GET /products HTTP/1.1" 200 OK
+eh-product-service  | INFO:     172.18.0.5:33504 - "GET /products/private/alice HTTP/1.1" 401 Unauthorized
+eh-product-service  | INFO:     172.18.0.5:40468 - "GET /products/private/alice HTTP/1.1" 200 OK
+eh-product-service  | INFO:     172.18.0.5:47812 - "GET /products HTTP/1.1" 200 OK
+eh-product-service  | INFO:     172.18.0.5:33130 - "GET /products HTTP/1.1" 200 OK
+eh-product-service  | INFO:     172.18.0.5:56130 - "GET /products/private/alice HTTP/1.1" 200 OK
+eh-product-service  | INFO:     172.18.0.5:59270 - "GET /products/private/alice HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     Started server process [1]
+eh-gateway-service  | INFO:     Waiting for application startup.
+eh-admin-service    | INFO:     Started server process [1]
+eh-admin-service    | INFO:     Waiting for application startup.
+eh-admin-service    | INFO:     Application startup complete.
+eh-admin-service    | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+eh-admin-service    | INFO:     172.18.0.5:33532 - "GET /admin/dashboard HTTP/1.1" 200 OK
+eh-admin-service    | INFO:     172.18.0.5:33536 - "GET /internal/status HTTP/1.1" 200 OK
+eh-admin-service    | INFO:     172.18.0.5:60738 - "GET /admin/dashboard HTTP/1.1" 401 Unauthorized
+eh-admin-service    | INFO:     172.18.0.5:45980 - "GET /admin/dashboard HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     Started server process [1]
+eh-auth-service     | INFO:     Waiting for application startup.
+eh-auth-service     | INFO:     Application startup complete.
+eh-auth-service     | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+eh-gateway-service  | INFO:     Application startup complete.
+eh-gateway-service  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+eh-gateway-service  | INFO:     172.18.0.1:56122 - "GET /health HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:56134 - "POST /auth/login HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:56150 - "GET /admin/dashboard HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:56152 - "GET /internal/status HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:38968 - "GET /health HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:52846 - "GET /gateway/routes HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:44516 - "POST /auth/login HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:36654 - "GET /products HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:48604 - "GET /products HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:58312 - "GET /admin/dashboard HTTP/1.1" 401 Unauthorized
+eh-gateway-service  | INFO:     172.18.0.1:54590 - "GET /products/private/alice HTTP/1.1" 401 Unauthorized
+eh-gateway-service  | INFO:     172.18.0.1:57992 - "POST /auth/login HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:45048 - "GET /admin/dashboard HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:45050 - "GET /products/private/alice HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:52286 - "POST /auth/login HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:57152 - "POST /auth/login HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:46638 - "POST /auth/login HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:34768 - "GET /products HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:50978 - "GET /products HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:38082 - "GET /products/private/alice HTTP/1.1" 200 OK
+eh-gateway-service  | INFO:     172.18.0.1:47326 - "GET /products/private/alice HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     172.18.0.5:39522 - "POST /auth/login HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     172.18.0.5:56866 - "POST /auth/login HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     172.18.0.5:60008 - "POST /auth/login HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     172.18.0.5:49182 - "POST /auth/login HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     172.18.0.5:58532 - "POST /auth/login HTTP/1.1" 200 OK
+eh-auth-service     | INFO:     172.18.0.5:53922 - "POST /auth/login HTTP/1.1" 200 OK

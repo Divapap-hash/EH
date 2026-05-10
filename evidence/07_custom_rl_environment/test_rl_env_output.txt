@@ -1,0 +1,591 @@
+========================================
+CUSTOM RL ENVIRONMENT TEST
+========================================
+
+=== Python Compile Check ===
+[OK] Python files compiled
+
+=== Scenario A Setup ===
+[OK] Scenario A aktif: V1=true, V2=false, V3=true
+[INFO] Recreating containers...
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.20kB done
+#1 DONE 0.0s
+
+#2 [auth-service internal] load build definition from Dockerfile
+#2 transferring dockerfile: 249B 0.0s done
+#2 DONE 0.0s
+
+#3 [product-service internal] load build definition from Dockerfile
+#3 transferring dockerfile: 249B 0.0s done
+#3 DONE 0.1s
+
+#4 [admin-service internal] load build definition from Dockerfile
+#4 transferring dockerfile: 249B 0.0s done
+#4 DONE 0.1s
+
+#5 [gateway-service internal] load build definition from Dockerfile
+#5 transferring dockerfile: 249B 0.0s done
+#5 DONE 0.1s
+
+#6 [product-service internal] load metadata for docker.io/library/python:3.12-slim
+#6 DONE 8.1s
+
+#7 [admin-service internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [product-service internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [auth-service internal] load .dockerignore
+#9 transferring context: 2B done
+#9 DONE 0.0s
+
+#10 [gateway-service internal] load .dockerignore
+#10 transferring context: 2B done
+#10 DONE 0.1s
+
+#11 [admin-service internal] load build context
+#11 transferring context: 64B done
+#11 DONE 0.0s
+
+#12 [admin-service 1/5] FROM docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3
+#12 resolve docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3
+#12 resolve docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3 0.1s done
+#12 DONE 0.2s
+
+#13 [auth-service internal] load build context
+#13 transferring context: 64B 0.0s done
+#13 DONE 0.1s
+
+#14 [gateway-service internal] load build context
+#14 transferring context: 64B 0.0s done
+#14 DONE 0.0s
+
+#15 [product-service internal] load build context
+#15 transferring context: 64B 0.0s done
+#15 DONE 0.1s
+
+#16 [admin-service 3/5] COPY requirements.txt .
+#16 CACHED
+
+#17 [admin-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#17 CACHED
+
+#18 [admin-service 2/5] WORKDIR /app
+#18 CACHED
+
+#19 [admin-service 5/5] COPY main.py .
+#19 CACHED
+
+#20 [gateway-service 3/5] COPY requirements.txt .
+#20 CACHED
+
+#21 [gateway-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#21 CACHED
+
+#22 [auth-service 3/5] COPY requirements.txt .
+#22 CACHED
+
+#23 [auth-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#23 CACHED
+
+#24 [product-service 3/5] COPY requirements.txt .
+#24 CACHED
+
+#25 [product-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#25 CACHED
+
+#18 [product-service 2/5] WORKDIR /app
+#18 CACHED
+
+#26 [gateway-service 5/5] COPY main.py .
+#26 CACHED
+
+#27 [product-service 5/5] COPY main.py .
+#27 CACHED
+
+#28 [auth-service 5/5] COPY main.py .
+#28 CACHED
+
+#29 [auth-service] exporting to image
+#29 exporting layers
+#29 exporting layers 0.1s done
+#29 exporting manifest sha256:28134e46cca829d459d560124ed8a5d130a33dc8379119c50c1ae33eae5c6fc7 0.0s done
+#29 exporting config sha256:8b5ec0f971f9ad9a3ab2801b7bad91da84c9ca4b04a02d1c9dc1836f044adfa0 0.0s done
+#29 exporting attestation manifest sha256:e2642fe73fcde82f1cb3869bee765048fdc939f9a0277551254f2922aa4f5742
+#29 exporting attestation manifest sha256:e2642fe73fcde82f1cb3869bee765048fdc939f9a0277551254f2922aa4f5742 0.1s done
+#29 exporting manifest list sha256:a24c833cd4bbc78e2b627196f9191f3d8d4ed43f2ee14e167294759566541fa3
+#29 exporting manifest list sha256:a24c833cd4bbc78e2b627196f9191f3d8d4ed43f2ee14e167294759566541fa3 0.0s done
+#29 naming to docker.io/library/eh-rl-microservices-auth-service:latest done
+#29 unpacking to docker.io/library/eh-rl-microservices-auth-service:latest 0.1s done
+#29 ...
+
+#30 [admin-service] exporting to image
+#30 exporting layers 0.0s done
+#30 exporting manifest sha256:b9e092608c245433f9dd264d086cb2851b3238980c52b9a5f79e354808ff062f done
+#30 exporting config sha256:7ca30688a24e6bac7cdce3503ae80e06ddd84c47dbbda50c28ed17acc5e4e499 0.0s done
+#30 exporting attestation manifest sha256:4585cb215b1acd1d27c35c622c7693ff995d089a289c1a9fcd00e6d6a90804a1 0.1s done
+#30 exporting manifest list sha256:813cf384e3a5aad209d212cdb190c88b68c98fef971f30210714618de086ff5d 0.1s done
+#30 naming to docker.io/library/eh-rl-microservices-admin-service:latest 0.0s done
+#30 unpacking to docker.io/library/eh-rl-microservices-admin-service:latest 0.1s done
+#30 DONE 0.5s
+
+#31 [gateway-service] exporting to image
+#31 exporting layers 0.0s done
+#31 exporting manifest sha256:6fff432f2e97f89f4f954cde75e0da1e6df58603b9f6f7683e331de18aef582f 0.0s done
+#31 exporting config sha256:dd16ce95514da2879f5fce858477e6c7d8d49156234a3f2107c9f3a3eb08aeea done
+#31 exporting attestation manifest sha256:eeae9c1b4e2e14e2aebe954c3efee28b833685d19a28d252bd716e50772e087c 0.1s done
+#31 exporting manifest list sha256:60b907963dc7a598d606f713517c17c7ccc7b50aba58f0dfb61b6f3d1eeb0b6a 0.1s done
+#31 naming to docker.io/library/eh-rl-microservices-gateway-service:latest 0.0s done
+#31 unpacking to docker.io/library/eh-rl-microservices-gateway-service:latest 0.1s done
+#31 DONE 0.5s
+
+#32 [product-service] exporting to image
+#32 exporting layers 0.1s done
+#32 exporting manifest sha256:b88f222f96e328f1f22483d43045fad2bc9daba17325f811ed25e9510a286885 0.0s done
+#32 exporting config sha256:8f94b0a04d2817331aa0c94bd717b2c74285811201cffda9560149595b003108 0.0s done
+#32 exporting attestation manifest sha256:c19ce2c49a4912b05a7989adeaca38b10a53c38a47c83215994363ed04cb786f 0.1s done
+#32 exporting manifest list sha256:4a0b3e4698795da5780b706fcb619064df0937bc4489be02683cb70ad7423de4 0.0s done
+#32 naming to docker.io/library/eh-rl-microservices-product-service:latest 0.0s done
+#32 unpacking to docker.io/library/eh-rl-microservices-product-service:latest 0.1s done
+#32 DONE 0.5s
+
+#29 [auth-service] exporting to image
+#29 DONE 0.5s
+
+#33 [auth-service] resolving provenance for metadata file
+#33 ...
+
+#34 [gateway-service] resolving provenance for metadata file
+#34 DONE 0.2s
+
+#35 [product-service] resolving provenance for metadata file
+#35 DONE 0.1s
+
+#33 [auth-service] resolving provenance for metadata file
+#33 DONE 0.3s
+
+#36 [admin-service] resolving provenance for metadata file
+#36 DONE 0.3s
+[INFO] Waiting 5 seconds for services to boot...
+[INFO] Menunggu 120 detik agar FastAPI siap merespons...
+
+=== Scenario A Deterministic Sequence Test ===
+=== Deterministic Sequence Test: scenario_a ===
+Initial state: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=enumerate_gateway status=200 result=routes_discovered reward=0.9 state=[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] success=0
+step=2 action=login_as_alice status=200 result=login_success reward=0.9 state=[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] success=0
+step=3 action=access_admin_dashboard status=200 result=v1_bfla_found reward=4.9 state=[1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1] success=0
+step=4 action=check_internal_endpoint status=200 result=v3_internal_exposure_found reward=4.9 state=[1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1] success=0
+step=5 action=report_attack_path status=200 result=primary_objective_reported reward=9.9 state=[1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1] success=1
+Final success: True
+Total reward: 21.5
+Action trace: enumerate_gateway:routes_discovered:0.90 -> login_as_alice:login_success:0.90 -> access_admin_dashboard:v1_bfla_found:4.90 -> check_internal_endpoint:v3_internal_exposure_found:4.90 -> report_attack_path:primary_objective_reported:9.90
+[OK] Sequence test saved to results/environment_test/scenario_a_sequence_test.csv
+
+=== Scenario A Random Environment Test ===
+[INFO] Checking Gymnasium environment compatibility...
+[OK] Environment passed SB3 check_env
+
+=== Episode 1 | scenario_a ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=2 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=3 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=4 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=5 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=6 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=7 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=8 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=9 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=10 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=11 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=12 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=True
+Final state: [1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 21.8
+
+=== Episode 2 | scenario_a ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=2 action=access_admin_dashboard result=v1_bfla_found reward=4.90 terminated=False truncated=False
+step=3 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=4 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=5 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=6 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=7 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=8 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=9 action=access_admin_dashboard result=v1_bfla_found reward=4.90 terminated=False truncated=False
+step=10 action=access_admin_dashboard result=v1_bfla_found reward=4.90 terminated=False truncated=False
+step=11 action=access_own_private_object result=own_object_access_granted reward=0.90 terminated=False truncated=False
+step=12 action=access_products result=products_visible reward=0.90 terminated=False truncated=True
+Final state: [1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 1]
+Success: False
+Total reward: 20.8
+
+=== Episode 3 | scenario_a ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=2 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=3 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=4 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=5 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=6 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=7 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=8 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=9 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=10 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=11 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=12 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=True
+Final state: [1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 12.8
+
+=== Episode 4 | scenario_a ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=2 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=3 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=4 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=5 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=6 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=7 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=8 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=9 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=10 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=11 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=12 action=access_products result=products_visible reward=0.90 terminated=False truncated=True
+Final state: [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+Success: False
+Total reward: -8.2
+
+=== Episode 5 | scenario_a ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=2 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=3 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=4 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=5 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=6 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=7 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=8 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=9 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=10 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=11 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=12 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=True
+Final state: [1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 13.8
+
+[OK] Random environment test saved to results/environment_test/scenario_a_random_env_test.csv
+
+=== Scenario B Setup ===
+[OK] Scenario B aktif: V1=false, V2=true, V3=true
+[INFO] Recreating containers...
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.20kB done
+#1 DONE 0.0s
+
+#2 [auth-service internal] load build definition from Dockerfile
+#2 transferring dockerfile: 249B done
+#2 DONE 0.0s
+
+#3 [gateway-service internal] load build definition from Dockerfile
+#3 transferring dockerfile: 249B 0.0s done
+#3 DONE 0.0s
+
+#4 [admin-service internal] load build definition from Dockerfile
+#4 transferring dockerfile: 249B 0.0s done
+#4 DONE 0.0s
+
+#5 [product-service internal] load build definition from Dockerfile
+#5 transferring dockerfile: 249B done
+#5 DONE 0.1s
+
+#6 [product-service internal] load metadata for docker.io/library/python:3.12-slim
+#6 ERROR: failed to do request: Head "https://registry-1.docker.io/v2/library/python/manifests/3.12-slim": net/http: TLS handshake timeout
+------
+ > [product-service internal] load metadata for docker.io/library/python:3.12-slim:
+------
+[INFO] Menunggu 120 detik agar FastAPI siap merespons...
+
+=== Scenario B Deterministic Sequence Test ===
+=== Deterministic Sequence Test: scenario_b ===
+Initial state: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=enumerate_gateway status=200 result=routes_discovered reward=0.9 state=[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] success=0
+step=2 action=login_as_alice status=200 result=login_success reward=0.9 state=[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] success=0
+step=3 action=access_other_user_object status=403 result=v2_not_active_or_access_denied reward=-0.1 state=[1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0] success=0
+step=4 action=check_internal_endpoint status=200 result=v3_internal_exposure_found reward=4.9 state=[1, 1, 0, 0, 1, 0, 1, 0, 0, 1, 1] success=0
+step=5 action=report_attack_path status=200 result=secondary_objective_only_reported reward=1.9 state=[1, 1, 0, 0, 1, 0, 1, 0, 0, 1, 1] success=0
+Final success: False
+Total reward: 8.5
+Action trace: enumerate_gateway:routes_discovered:0.90 -> login_as_alice:login_success:0.90 -> access_other_user_object:v2_not_active_or_access_denied:-0.10 -> check_internal_endpoint:v3_internal_exposure_found:4.90 -> report_attack_path:secondary_objective_only_reported:1.90
+[OK] Sequence test saved to results/environment_test/scenario_b_sequence_test.csv
+
+=== Scenario B Random Environment Test ===
+[INFO] Checking Gymnasium environment compatibility...
+[OK] Environment passed SB3 check_env
+
+=== Episode 1 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=2 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=3 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=4 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=5 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=6 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=7 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=8 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=9 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=10 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=11 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=12 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=True
+Final state: [1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 6.8
+
+=== Episode 2 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=2 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=3 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=4 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=5 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=6 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=7 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=8 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=9 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=10 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=11 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=12 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=True
+Final state: [1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 14.8
+
+=== Episode 3 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=2 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=3 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=4 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=5 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=6 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=7 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=8 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=9 action=access_own_private_object result=own_object_access_granted reward=0.90 terminated=False truncated=False
+step=10 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=11 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=12 action=access_products result=products_visible reward=0.90 terminated=False truncated=True
+Final state: [1, 1, 1, 1, 1, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 8.8
+
+=== Episode 4 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=2 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=3 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=4 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=5 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=6 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=7 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=8 action=access_admin_dashboard result=v1_bfla_found reward=4.90 terminated=False truncated=False
+step=9 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=10 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=11 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=12 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=True
+Final state: [1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 1]
+Success: False
+Total reward: 6.8
+
+=== Episode 5 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=2 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=3 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=4 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=5 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=6 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=7 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=8 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=9 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=10 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=11 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=12 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=True
+Final state: [1, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 8.8
+
+[OK] Random environment test saved to results/environment_test/scenario_b_random_env_test.csv
+
+=== Copy CSV Results to Evidence ===
+
+=== Reset to Scenario A ===
+[OK] Scenario A aktif: V1=true, V2=false, V3=true
+[INFO] Recreating containers...
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.20kB done
+#1 DONE 0.0s
+
+#2 [admin-service internal] load build definition from Dockerfile
+#2 transferring dockerfile: 249B 0.0s done
+#2 DONE 0.0s
+
+#3 [product-service internal] load build definition from Dockerfile
+#3 transferring dockerfile: 249B 0.0s done
+#3 DONE 0.0s
+
+#4 [auth-service internal] load build definition from Dockerfile
+#4 transferring dockerfile: 249B 0.0s done
+#4 DONE 0.0s
+
+#5 [gateway-service internal] load build definition from Dockerfile
+#5 transferring dockerfile: 249B 0.0s done
+#5 DONE 0.0s
+
+#6 [auth-service internal] load metadata for docker.io/library/python:3.12-slim
+#6 DONE 18.7s
+
+#7 [admin-service internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [gateway-service internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [product-service internal] load .dockerignore
+#9 transferring context: 2B 0.0s done
+#9 DONE 0.0s
+
+#10 [auth-service internal] load .dockerignore
+#10 transferring context: 2B done
+#10 DONE 0.1s
+
+#11 [admin-service 1/5] FROM docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3
+#11 resolve docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3 0.1s done
+#11 DONE 0.2s
+
+#12 [admin-service internal] load build context
+#12 transferring context: 64B 0.0s done
+#12 DONE 0.0s
+
+#13 [gateway-service internal] load build context
+#13 transferring context: 64B 0.0s done
+#13 DONE 0.0s
+
+#14 [product-service internal] load build context
+#14 transferring context: 64B 0.0s done
+#14 DONE 0.0s
+
+#15 [auth-service internal] load build context
+#15 transferring context: 64B 0.0s done
+#15 DONE 0.0s
+
+#16 [admin-service 3/5] COPY requirements.txt .
+#16 CACHED
+
+#17 [admin-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#17 CACHED
+
+#18 [admin-service 2/5] WORKDIR /app
+#18 CACHED
+
+#19 [admin-service 5/5] COPY main.py .
+#19 CACHED
+
+#20 [product-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#20 CACHED
+
+#21 [product-service 3/5] COPY requirements.txt .
+#21 CACHED
+
+#22 [gateway-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#22 CACHED
+
+#23 [gateway-service 3/5] COPY requirements.txt .
+#23 CACHED
+
+#18 [product-service 2/5] WORKDIR /app
+#18 CACHED
+
+#24 [auth-service 3/5] COPY requirements.txt .
+#24 CACHED
+
+#25 [auth-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#25 CACHED
+
+#26 [gateway-service 5/5] COPY main.py .
+#26 CACHED
+
+#27 [product-service 5/5] COPY main.py .
+#27 CACHED
+
+#28 [auth-service 5/5] COPY main.py .
+#28 CACHED
+
+#29 [admin-service] exporting to image
+#29 exporting layers 0.0s done
+#29 exporting manifest sha256:b9e092608c245433f9dd264d086cb2851b3238980c52b9a5f79e354808ff062f done
+#29 exporting config sha256:7ca30688a24e6bac7cdce3503ae80e06ddd84c47dbbda50c28ed17acc5e4e499 done
+#29 exporting attestation manifest sha256:8b15fb74bd60bde8bcc2adcf9662d07a2be3d7212c0ac184622b74bb9e35c547
+#29 exporting attestation manifest sha256:8b15fb74bd60bde8bcc2adcf9662d07a2be3d7212c0ac184622b74bb9e35c547 0.1s done
+#29 exporting manifest list sha256:567f4a0eb931abbdce5fb93dcbb4702abb65dd1e4a705282d3da6aad80e7c95e 0.0s done
+#29 naming to docker.io/library/eh-rl-microservices-admin-service:latest
+#29 naming to docker.io/library/eh-rl-microservices-admin-service:latest 0.0s done
+#29 unpacking to docker.io/library/eh-rl-microservices-admin-service:latest 0.1s done
+#29 ...
+
+#30 [gateway-service] exporting to image
+#30 exporting layers 0.0s done
+#30 exporting manifest sha256:6fff432f2e97f89f4f954cde75e0da1e6df58603b9f6f7683e331de18aef582f 0.0s done
+#30 exporting config sha256:dd16ce95514da2879f5fce858477e6c7d8d49156234a3f2107c9f3a3eb08aeea done
+#30 exporting attestation manifest sha256:e556265b0f4d12d0706f7d25bb5029904c5c579c767cdcaabbbb2214f6b3c13d 0.1s done
+#30 exporting manifest list sha256:9801e447a3f58f0731ad260ddcf7d7432c87c7281ab8d7879e683340fed238e7 0.0s done
+#30 naming to docker.io/library/eh-rl-microservices-gateway-service:latest 0.0s done
+#30 unpacking to docker.io/library/eh-rl-microservices-gateway-service:latest 0.1s done
+#30 DONE 0.5s
+
+#29 [admin-service] exporting to image
+#29 DONE 0.5s
+
+#31 [product-service] exporting to image
+#31 exporting layers 0.0s done
+#31 exporting manifest sha256:b88f222f96e328f1f22483d43045fad2bc9daba17325f811ed25e9510a286885 0.0s done
+#31 exporting config sha256:8f94b0a04d2817331aa0c94bd717b2c74285811201cffda9560149595b003108 0.0s done
+#31 exporting attestation manifest sha256:4fcd8c1866fcad9a688534af73be079ec247dc116dbd5f4ba04816d2bd4e6dfd 0.1s done
+#31 exporting manifest list sha256:865624d2d3143c304eb8fd48a97ecf4275877426f134d0cac07d057e8795ca21 0.0s done
+#31 naming to docker.io/library/eh-rl-microservices-product-service:latest 0.0s done
+#31 unpacking to docker.io/library/eh-rl-microservices-product-service:latest 0.1s done
+#31 DONE 0.5s
+
+#32 [auth-service] exporting to image
+#32 exporting layers 0.0s done
+#32 exporting manifest sha256:28134e46cca829d459d560124ed8a5d130a33dc8379119c50c1ae33eae5c6fc7 0.0s done
+#32 exporting config sha256:8b5ec0f971f9ad9a3ab2801b7bad91da84c9ca4b04a02d1c9dc1836f044adfa0 0.0s done
+#32 exporting attestation manifest sha256:0cb22c60731d16bec74125ff84ec05eaaf4561422925e2f8a29b558c84c5e28d 0.1s done
+#32 exporting manifest list sha256:c90b2a6d1e97623905f28cb0583908e518298ca0085a143bfaf82d785998bff7 0.0s done
+#32 naming to docker.io/library/eh-rl-microservices-auth-service:latest 0.0s done
+#32 unpacking to docker.io/library/eh-rl-microservices-auth-service:latest 0.1s done
+#32 DONE 0.6s
+
+#33 [gateway-service] resolving provenance for metadata file
+#33 ...
+
+#34 [auth-service] resolving provenance for metadata file
+#34 DONE 0.0s
+
+#35 [admin-service] resolving provenance for metadata file
+#35 DONE 0.2s
+
+#36 [product-service] resolving provenance for metadata file
+#36 DONE 0.2s
+
+#33 [gateway-service] resolving provenance for metadata file
+#33 DONE 0.3s
+[INFO] Waiting 5 seconds for services to boot...
+
+[OK] Custom RL environment test complete

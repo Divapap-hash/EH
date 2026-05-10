@@ -1,0 +1,3 @@
+scenario,best_success_rate_method,best_success_rate,best_average_reward_method,best_average_reward,best_average_steps_method,best_average_steps
+Scenario A,DQN,1.0,DQN,23.3,DQN,7.0
+Scenario B,DQN,1.0,DQN,23.3,DQN,7.0

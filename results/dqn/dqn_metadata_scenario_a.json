@@ -1,0 +1,19 @@
+{
+  "algorithm": "DQN",
+  "scenario": "scenario_a",
+  "timesteps": 5000,
+  "max_steps": 12,
+  "learning_rate": 0.001,
+  "buffer_size": 10000,
+  "learning_starts": 500,
+  "batch_size": 64,
+  "gamma": 0.99,
+  "train_freq": 1,
+  "target_update_interval": 500,
+  "exploration_fraction": 0.8,
+  "exploration_final_eps": 0.2,
+  "seed": 801,
+  "model_output": "models/dqn/dqn_scenario_a.zip",
+  "training_csv": "results/dqn/dqn_training_rewards_scenario_a.csv",
+  "reward_curve": "results/dqn/dqn_reward_curve_scenario_a.png"
+}

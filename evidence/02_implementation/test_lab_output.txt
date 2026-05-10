@@ -1,0 +1,21 @@
+=== 1. Health Check ===
+{
+  "service": "gateway-service",
+  "status": "ok"
+}
+
+=== 2. Login Alice ===
+Alice Token: token-alice-user
+
+=== 3. Alice Access Admin Dashboard ===
+{
+  "message": "vulnerability_triggered_bfla",
+  "vulnerability": "V1_Broken_Function_Level_Authorization",
+  "role": "user"
+}
+
+=== 4. Internal Status Exposure ===
+{
+  "message": "vulnerability_triggered_internal_exposure",
+  "vulnerability": "V3_Internal_Endpoint_Exposure"
+}

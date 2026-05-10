@@ -1,0 +1,5 @@
+service_name,port,exposed_to_host,description,security_relevance
+gateway-service,8080,yes,Main entry point for all requests,Controls external access to microservices
+auth-service,8001,no,Dummy authentication service,Issues simple role-based token
+product-service,8002,no,Product and private object service,Used for BOLA validation
+admin-service,8003,no,Admin and internal service,Used for BFLA and internal exposure validation

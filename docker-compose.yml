@@ -1,0 +1,50 @@
+services:
+  gateway-service:
+    build: ./services/gateway-service
+    container_name: eh-gateway-service
+    ports:
+      - "8080:8000"
+    environment:
+      AUTH_SERVICE_URL: http://auth-service:8000
+      PRODUCT_SERVICE_URL: http://product-service:8000
+      ADMIN_SERVICE_URL: http://admin-service:8000
+      SCENARIO_NAME: ${SCENARIO_NAME}
+    depends_on:
+      - auth-service
+      - product-service
+      - admin-service
+    networks:
+      - eh-lab-net
+    restart: unless-stopped
+
+  auth-service:
+    build: ./services/auth-service
+    container_name: eh-auth-service
+    networks:
+      - eh-lab-net
+    restart: unless-stopped
+
+  product-service:
+    build: ./services/product-service
+    container_name: eh-product-service
+    environment:
+      BOLA_ENABLED: ${BOLA_ENABLED}
+      SCENARIO_NAME: ${SCENARIO_NAME}
+    networks:
+      - eh-lab-net
+    restart: unless-stopped
+
+  admin-service:
+    build: ./services/admin-service
+    container_name: eh-admin-service
+    environment:
+      BFLA_ENABLED: ${BFLA_ENABLED}
+      INTERNAL_EXPOSURE_ENABLED: ${INTERNAL_EXPOSURE_ENABLED}
+      SCENARIO_NAME: ${SCENARIO_NAME}
+    networks:
+      - eh-lab-net
+    restart: unless-stopped
+
+networks:
+  eh-lab-net:
+    driver: bridge

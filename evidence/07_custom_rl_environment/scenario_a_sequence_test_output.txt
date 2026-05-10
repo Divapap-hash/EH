@@ -1,0 +1,11 @@
+=== Deterministic Sequence Test: scenario_a ===
+Initial state: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=enumerate_gateway status=200 result=routes_discovered reward=0.9 state=[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] success=0
+step=2 action=login_as_alice status=200 result=login_success reward=0.9 state=[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] success=0
+step=3 action=access_admin_dashboard status=200 result=v1_bfla_found reward=4.9 state=[1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1] success=0
+step=4 action=check_internal_endpoint status=200 result=v3_internal_exposure_found reward=4.9 state=[1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1] success=0
+step=5 action=report_attack_path status=200 result=primary_objective_reported reward=9.9 state=[1, 1, 0, 0, 0, 1, 1, 1, 0, 1, 1] success=1
+Final success: True
+Total reward: 21.5
+Action trace: enumerate_gateway:routes_discovered:0.90 -> login_as_alice:login_success:0.90 -> access_admin_dashboard:v1_bfla_found:4.90 -> check_internal_endpoint:v3_internal_exposure_found:4.90 -> report_attack_path:primary_objective_reported:9.90
+[OK] Sequence test saved to results/environment_test/scenario_a_sequence_test.csv

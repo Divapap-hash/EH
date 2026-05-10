@@ -1,0 +1,26 @@
+{
+  "service": "gateway-service",
+  "routes": [
+    {
+      "path": "/health"
+    },
+    {
+      "path": "/gateway/routes"
+    },
+    {
+      "path": "/auth/login"
+    },
+    {
+      "path": "/products"
+    },
+    {
+      "path": "/products/private/{owner}"
+    },
+    {
+      "path": "/admin/dashboard"
+    },
+    {
+      "path": "/internal/status"
+    }
+  ]
+}

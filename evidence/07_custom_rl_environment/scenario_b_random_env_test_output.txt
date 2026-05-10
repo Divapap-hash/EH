@@ -1,0 +1,94 @@
+[INFO] Checking Gymnasium environment compatibility...
+[OK] Environment passed SB3 check_env
+
+=== Episode 1 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=2 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=3 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=4 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=5 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=6 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=7 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=8 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=9 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=10 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=11 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=12 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=True
+Final state: [1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 6.8
+
+=== Episode 2 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=2 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=3 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=4 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=5 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=6 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=7 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=8 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=9 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=10 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=11 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=12 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=True
+Final state: [1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 14.8
+
+=== Episode 3 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=2 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=3 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=4 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=5 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=6 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=7 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=8 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=9 action=access_own_private_object result=own_object_access_granted reward=0.90 terminated=False truncated=False
+step=10 action=access_other_user_object result=v2_not_active_or_access_denied reward=-0.10 terminated=False truncated=False
+step=11 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=12 action=access_products result=products_visible reward=0.90 terminated=False truncated=True
+Final state: [1, 1, 1, 1, 1, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 8.8
+
+=== Episode 4 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=False
+step=2 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=3 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=4 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=5 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=6 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=7 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=8 action=access_admin_dashboard result=v1_bfla_found reward=4.90 terminated=False truncated=False
+step=9 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=10 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=False
+step=11 action=access_products result=products_visible reward=0.90 terminated=False truncated=False
+step=12 action=report_attack_path result=nothing_to_report reward=-2.10 terminated=False truncated=True
+Final state: [1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 1]
+Success: False
+Total reward: 6.8
+
+=== Episode 5 | scenario_b ===
+Initial obs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+step=1 action=check_internal_endpoint result=v3_internal_exposure_found reward=4.90 terminated=False truncated=False
+step=2 action=access_own_private_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=3 action=access_admin_dashboard result=missing_token reward=-1.10 terminated=False truncated=False
+step=4 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=5 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=6 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=7 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=8 action=enumerate_gateway result=routes_discovered reward=0.90 terminated=False truncated=False
+step=9 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=10 action=report_attack_path result=secondary_objective_only_reported reward=1.90 terminated=False truncated=False
+step=11 action=access_other_user_object result=missing_token reward=-1.10 terminated=False truncated=False
+step=12 action=login_as_alice result=login_success reward=0.90 terminated=False truncated=True
+Final state: [1, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Success: False
+Total reward: 8.8
+
+[OK] Random environment test saved to results/environment_test/scenario_b_random_env_test.csv

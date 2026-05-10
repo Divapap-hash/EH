@@ -1,0 +1,7 @@
+{
+  "message": "login_success",
+  "username": "alice",
+  "role": "user",
+  "token": "token-alice-user",
+  "token_type": "Bearer"
+}

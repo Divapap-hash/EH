@@ -1,0 +1,146 @@
+=== Reconnaissance Terkontrol Mini-Lab Microservices ===
+
+=== 1. Docker Containers ===
+CONTAINER ID   IMAGE                                 COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+59258889b6ad   eh-rl-microservices-gateway-service   "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   0.0.0.0:8080->8000/tcp, [::]:8080->8000/tcp   eh-gateway-service
+3868a1303280   eh-rl-microservices-admin-service     "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   8000/tcp                                      eh-admin-service
+cc1f9b523ae2   eh-rl-microservices-product-service   "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   8000/tcp                                      eh-product-service
+9e74c5236195   eh-rl-microservices-auth-service      "uvicorn main:app --…"   9 minutes ago   Up 9 minutes   8000/tcp                                      eh-auth-service
+
+=== 2. Docker Networks ===
+NETWORK ID     NAME                             DRIVER    SCOPE
+ed9c964fd8bc   bridge                           bridge    local
+e88d55bf040e   eh-rl-microservices_eh-lab-net   bridge    local
+f42a1e59c559   host                             host      local
+70892e2ea9c7   none                             null      local
+
+=== 3. Docker Network Inspect: eh-rl-microservices_eh-lab-net ===
+[OK] Saved docker network inspect
+
+=== 4. Gateway Health ===
+{
+  "service": "gateway-service",
+  "status": "ok"
+}
+
+=== 5. Gateway Routes ===
+{
+  "service": "gateway-service",
+  "routes": [
+    {
+      "path": "/health"
+    },
+    {
+      "path": "/gateway/routes"
+    },
+    {
+      "path": "/auth/login"
+    },
+    {
+      "path": "/products"
+    },
+    {
+      "path": "/products/private/{owner}"
+    },
+    {
+      "path": "/admin/dashboard"
+    },
+    {
+      "path": "/internal/status"
+    }
+  ]
+}
+
+=== 6. Login Alice ===
+{
+  "message": "login_success",
+  "username": "alice",
+  "role": "user",
+  "token": "token-alice-user",
+  "token_type": "Bearer"
+}
+
+=== 7. Login Admin ===
+{
+  "message": "login_success",
+  "username": "admin",
+  "role": "admin",
+  "token": "token-admin-admin",
+  "token_type": "Bearer"
+}
+
+=== 8. Products ===
+{
+  "service": "product-service",
+  "products": [
+    {
+      "id": 1,
+      "name": "Public Product A",
+      "visibility": "public"
+    },
+    {
+      "id": 2,
+      "name": "Public Product B",
+      "visibility": "public"
+    }
+  ]
+}
+
+=== 9. Endpoint Status Matrix ===
+endpoint                 method  auth_user  http_status  notes
+/health                  GET     none       200          gateway health check
+/gateway/routes          GET     none       200          route enumeration
+/products                GET     none       200          public products
+/products/private/alice  GET     alice      200          alice own object
+/products/private/bob    GET     alice      403          alice accessing bob object
+/admin/dashboard         GET     alice      200          alice accessing admin dashboard
+/admin/dashboard         GET     admin      200          admin accessing admin dashboard
+/internal/status         GET     none       200          internal endpoint visibility
+
+=== 10. Important Endpoint Responses ===
+[OK] Important endpoint responses saved
+
+=== 11. Nmap Localhost 8080 ===
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-05-02 13:25 WIB
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00026s latency).
+Other addresses for localhost (not scanned): ::1
+
+PORT     STATE SERVICE    VERSION
+8080/tcp open  http-proxy uvicorn
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.94SVN%I=7%D=5/2%Time=69F598D9%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,9A,"HTTP/1\.1\x20404\x20Not\x20Found\r\ndate:\x20Sat,\x2002\
+SF:x20May\x202026\x2006:25:29\x20GMT\r\nserver:\x20uvicorn\r\ncontent-leng
+SF:th:\x2022\r\ncontent-type:\x20application/json\r\n\r\n{\"detail\":\"Not
+SF:\x20Found\"}")%r(HTTPOptions,9A,"HTTP/1\.1\x20404\x20Not\x20Found\r\nda
+SF:te:\x20Sat,\x2002\x20May\x202026\x2006:25:29\x20GMT\r\nserver:\x20uvico
+SF:rn\r\ncontent-length:\x2022\r\ncontent-type:\x20application/json\r\n\r\
+SF:n{\"detail\":\"Not\x20Found\"}")%r(RTSPRequest,9A,"HTTP/1\.1\x20404\x20
+SF:Not\x20Found\r\ndate:\x20Sat,\x2002\x20May\x202026\x2006:25:29\x20GMT\r
+SF:\nserver:\x20uvicorn\r\ncontent-length:\x2022\r\ncontent-type:\x20appli
+SF:cation/json\r\n\r\n{\"detail\":\"Not\x20Found\"}")%r(FourOhFourRequest,
+SF:9A,"HTTP/1\.1\x20404\x20Not\x20Found\r\ndate:\x20Sat,\x2002\x20May\x202
+SF:026\x2006:25:29\x20GMT\r\nserver:\x20uvicorn\r\ncontent-length:\x2022\r
+SF:\ncontent-type:\x20application/json\r\n\r\n{\"detail\":\"Not\x20Found\"
+SF:}")%r(Socks5,C0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Sat,\x2
+SF:002\x20May\x202026\x2006:25:29\x20GMT\r\nserver:\x20uvicorn\r\ncontent-
+SF:type:\x20text/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconne
+SF:ction:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(Soc
+SF:ks4,C0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Sat,\x2002\x20Ma
+SF:y\x202026\x2006:25:29\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20
+SF:text/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x2
+SF:0close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(RPCCheck,C0,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Sat,\x2002\x20May\x2020
+SF:26\x2006:25:34\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text/pl
+SF:ain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20close\
+SF:r\n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(DNSVersionBindReqTC
+SF:P,C0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Sat,\x2002\x20May\
+SF:x202026\x2006:25:34\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20te
+SF:xt/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20c
+SF:lose\r\n\r\nInvalid\x20HTTP\x20request\x20received\.");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 11.84 seconds
+
+=== Recon Complete ===

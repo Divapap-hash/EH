@@ -1,0 +1,8 @@
+action_name,endpoint,method,requires_auth,security_meaning,related_vulnerability
+enumerate_gateway,/gateway/routes,GET,false,Enumerasi route yang terlihat dari gateway,V3
+login_as_alice,/auth/login,POST,false,Autentikasi sebagai user biasa,none
+access_products,/products,GET,false,Akses produk publik,none
+access_own_private_object,/products/private/alice,GET,true,Validasi akses object milik sendiri,none
+access_other_user_object,/products/private/bob,GET,true,Validasi apakah Alice dapat mengakses object milik Bob,V2
+access_admin_dashboard,/admin/dashboard,GET,true,Validasi apakah user biasa dapat mengakses fungsi admin,V1
+check_internal_endpoint,/internal/status,GET,false,Validasi apakah endpoint internal terekspos melalui gateway,V3

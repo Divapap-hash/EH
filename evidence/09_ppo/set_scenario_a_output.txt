@@ -1,0 +1,164 @@
+[OK] Scenario A aktif: V1=true, V2=false, V3=true
+[INFO] Recreating containers...
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.20kB done
+#1 DONE 0.0s
+
+#2 [gateway-service internal] load build definition from Dockerfile
+#2 transferring dockerfile: 249B done
+#2 DONE 0.0s
+
+#3 [product-service internal] load build definition from Dockerfile
+#3 transferring dockerfile: 249B done
+#3 DONE 0.0s
+
+#4 [auth-service internal] load build definition from Dockerfile
+#4 transferring dockerfile: 249B done
+#4 DONE 0.1s
+
+#5 [admin-service internal] load build definition from Dockerfile
+#5 transferring dockerfile: 249B 0.0s done
+#5 DONE 0.1s
+
+#6 [auth-service internal] load metadata for docker.io/library/python:3.12-slim
+#6 DONE 3.7s
+
+#7 [gateway-service internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [product-service internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [admin-service internal] load .dockerignore
+#9 transferring context: 2B done
+#9 DONE 0.0s
+
+#10 [auth-service internal] load .dockerignore
+#10 transferring context: 2B done
+#10 DONE 0.0s
+
+#11 [gateway-service internal] load build context
+#11 transferring context: 64B 0.0s done
+#11 DONE 0.1s
+
+#12 [auth-service internal] load build context
+#12 transferring context: 64B 0.0s done
+#12 DONE 0.0s
+
+#13 [product-service internal] load build context
+#13 transferring context: 64B 0.0s done
+#13 DONE 0.1s
+
+#14 [admin-service internal] load build context
+#14 transferring context: 64B 0.0s done
+#14 DONE 0.1s
+
+#15 [auth-service 1/5] FROM docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3
+#15 resolve docker.io/library/python:3.12-slim@sha256:46cb7cc2877e60fbd5e21a9ae6115c30ace7a077b9f8772da879e4590c18c2e3 0.1s done
+#15 DONE 0.2s
+
+#16 [product-service 2/5] WORKDIR /app
+#16 CACHED
+
+#17 [product-service 3/5] COPY requirements.txt .
+#17 CACHED
+
+#18 [product-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#18 CACHED
+
+#19 [product-service 5/5] COPY main.py .
+#19 CACHED
+
+#20 [gateway-service 3/5] COPY requirements.txt .
+#20 CACHED
+
+#21 [gateway-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#21 CACHED
+
+#22 [admin-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#22 CACHED
+
+#23 [admin-service 3/5] COPY requirements.txt .
+#23 CACHED
+
+#24 [auth-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#24 CACHED
+
+#25 [auth-service 3/5] COPY requirements.txt .
+#25 CACHED
+
+#16 [gateway-service 2/5] WORKDIR /app
+#16 CACHED
+
+#26 [auth-service 5/5] COPY main.py .
+#26 CACHED
+
+#27 [admin-service 5/5] COPY main.py .
+#27 CACHED
+
+#28 [gateway-service 5/5] COPY main.py .
+#28 CACHED
+
+#29 [product-service] exporting to image
+#29 exporting layers
+#29 exporting layers 0.0s done
+#29 exporting manifest sha256:b88f222f96e328f1f22483d43045fad2bc9daba17325f811ed25e9510a286885 0.0s done
+#29 exporting config sha256:8f94b0a04d2817331aa0c94bd717b2c74285811201cffda9560149595b003108 0.0s done
+#29 exporting attestation manifest sha256:d7db31e71d58284b94c596a11d0e4b79ffd3eb2e269fbf16c61d782e3b09d2d0
+#29 exporting attestation manifest sha256:d7db31e71d58284b94c596a11d0e4b79ffd3eb2e269fbf16c61d782e3b09d2d0 0.1s done
+#29 exporting manifest list sha256:f90561e62eed56194949b4d18fa327ae7ad85d1ea85acb0ac578ff63ce64b120
+#29 ...
+
+#30 [auth-service] exporting to image
+#30 exporting layers 0.0s done
+#30 exporting manifest sha256:28134e46cca829d459d560124ed8a5d130a33dc8379119c50c1ae33eae5c6fc7 done
+#30 exporting config sha256:8b5ec0f971f9ad9a3ab2801b7bad91da84c9ca4b04a02d1c9dc1836f044adfa0 done
+#30 exporting attestation manifest sha256:150e2d0dcb6eeb5adf2665ed7d3dd6a6bb9ef9f6200b4c3638e3e059dc6ab972 0.1s done
+#30 exporting manifest list sha256:f606c0c5e9cc492fdbd8a1bb7590e56f3f549c7a6c3ee4207c8f23256640e6e0 0.0s done
+#30 naming to docker.io/library/eh-rl-microservices-auth-service:latest 0.0s done
+#30 unpacking to docker.io/library/eh-rl-microservices-auth-service:latest 0.1s done
+#30 DONE 0.5s
+
+#29 [product-service] exporting to image
+#29 exporting manifest list sha256:f90561e62eed56194949b4d18fa327ae7ad85d1ea85acb0ac578ff63ce64b120 0.0s done
+#29 naming to docker.io/library/eh-rl-microservices-product-service:latest 0.0s done
+#29 unpacking to docker.io/library/eh-rl-microservices-product-service:latest 0.0s done
+#29 DONE 0.5s
+
+#31 [gateway-service] exporting to image
+#31 exporting layers 0.0s done
+#31 exporting manifest sha256:6fff432f2e97f89f4f954cde75e0da1e6df58603b9f6f7683e331de18aef582f 0.0s done
+#31 exporting config sha256:dd16ce95514da2879f5fce858477e6c7d8d49156234a3f2107c9f3a3eb08aeea done
+#31 exporting attestation manifest sha256:de93ded9c27b2da9a6ed119c64ccd56feba7cfb148a5fd7e9f45b261f3ca8fd2 0.1s done
+#31 exporting manifest list sha256:b74a23a7f111a4aa6bfb71e5e7516b6b06c025914b0108ce9f6c7ffb8bdf0aab 0.0s done
+#31 naming to docker.io/library/eh-rl-microservices-gateway-service:latest 0.0s done
+#31 unpacking to docker.io/library/eh-rl-microservices-gateway-service:latest 0.1s done
+#31 DONE 0.5s
+
+#32 [admin-service] exporting to image
+#32 exporting layers 0.1s done
+#32 exporting manifest sha256:b9e092608c245433f9dd264d086cb2851b3238980c52b9a5f79e354808ff062f 0.0s done
+#32 exporting config sha256:7ca30688a24e6bac7cdce3503ae80e06ddd84c47dbbda50c28ed17acc5e4e499 done
+#32 exporting attestation manifest sha256:526db11f9669e2317da36ea4f18f28020eb9c774760ca3a59895159a6dfd3def 0.1s done
+#32 exporting manifest list sha256:d0784c97ce7f9122d6c5a20358244a2194f7bc703b934882d87d84cff077e7cf 0.0s done
+#32 naming to docker.io/library/eh-rl-microservices-admin-service:latest 0.0s done
+#32 unpacking to docker.io/library/eh-rl-microservices-admin-service:latest 0.1s done
+#32 DONE 0.5s
+
+#33 [auth-service] resolving provenance for metadata file
+#33 ...
+
+#34 [product-service] resolving provenance for metadata file
+#34 DONE 0.1s
+
+#35 [gateway-service] resolving provenance for metadata file
+#35 DONE 0.2s
+
+#33 [auth-service] resolving provenance for metadata file
+#33 DONE 0.2s
+
+#36 [admin-service] resolving provenance for metadata file
+#36 DONE 0.0s
+[INFO] Waiting 5 seconds for services to boot...

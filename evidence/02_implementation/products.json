@@ -1,0 +1,15 @@
+{
+  "service": "product-service",
+  "products": [
+    {
+      "id": 1,
+      "name": "Public Product A",
+      "visibility": "public"
+    },
+    {
+      "id": 2,
+      "name": "Public Product B",
+      "visibility": "public"
+    }
+  ]
+}

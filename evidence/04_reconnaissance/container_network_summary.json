@@ -1,0 +1,120 @@
+{
+  "name": "/eh-gateway-service",
+  "status": "running",
+  "ip": {
+    "eh-rl-microservices_eh-lab-net": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+        "eh-gateway-service",
+        "gateway-service"
+      ],
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e88d55bf040e05107d7dbb97d1812dcd5c22a781b057c73ede340f03e34bd92d",
+      "EndpointID": "7286673dd33142e008ee632faaf1a121087b11d71349cb37ee9fa21a7dddb33d",
+      "Gateway": "172.18.0.1",
+      "IPAddress": "172.18.0.5",
+      "MacAddress": "c2:99:90:09:01:d6",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+        "eh-gateway-service",
+        "gateway-service",
+        "59258889b6ad"
+      ]
+    }
+  }
+}
+{
+  "name": "/eh-auth-service",
+  "status": "running",
+  "ip": {
+    "eh-rl-microservices_eh-lab-net": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+        "eh-auth-service",
+        "auth-service"
+      ],
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e88d55bf040e05107d7dbb97d1812dcd5c22a781b057c73ede340f03e34bd92d",
+      "EndpointID": "c2c54f89ff32c7439fa06af7ad117426d638abade172581fcf1df460ea2eac44",
+      "Gateway": "172.18.0.1",
+      "IPAddress": "172.18.0.4",
+      "MacAddress": "ae:bb:76:30:b9:d8",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+        "eh-auth-service",
+        "auth-service",
+        "9e74c5236195"
+      ]
+    }
+  }
+}
+{
+  "name": "/eh-product-service",
+  "status": "running",
+  "ip": {
+    "eh-rl-microservices_eh-lab-net": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+        "eh-product-service",
+        "product-service"
+      ],
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e88d55bf040e05107d7dbb97d1812dcd5c22a781b057c73ede340f03e34bd92d",
+      "EndpointID": "fde03fdc7946e9e8294f2e730c151348b8ddf3c75a9fd10191df294a8c1eb900",
+      "Gateway": "172.18.0.1",
+      "IPAddress": "172.18.0.2",
+      "MacAddress": "1a:29:54:28:dc:12",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+        "eh-product-service",
+        "product-service",
+        "cc1f9b523ae2"
+      ]
+    }
+  }
+}
+{
+  "name": "/eh-admin-service",
+  "status": "running",
+  "ip": {
+    "eh-rl-microservices_eh-lab-net": {
+      "IPAMConfig": null,
+      "Links": null,
+      "Aliases": [
+        "eh-admin-service",
+        "admin-service"
+      ],
+      "DriverOpts": null,
+      "GwPriority": 0,
+      "NetworkID": "e88d55bf040e05107d7dbb97d1812dcd5c22a781b057c73ede340f03e34bd92d",
+      "EndpointID": "6488a3d50b4119ee6ff0fc1cff53342ad2244c7e6c8f7cfd105c2f5b42dbdccc",
+      "Gateway": "172.18.0.1",
+      "IPAddress": "172.18.0.3",
+      "MacAddress": "ba:cd:bb:5e:cd:aa",
+      "IPPrefixLen": 16,
+      "IPv6Gateway": "",
+      "GlobalIPv6Address": "",
+      "GlobalIPv6PrefixLen": 0,
+      "DNSNames": [
+        "eh-admin-service",
+        "admin-service",
+        "3868a1303280"
+      ]
+    }
+  }
+}

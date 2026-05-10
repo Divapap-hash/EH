@@ -1,0 +1,4 @@
+[OK] Markdown analysis saved to results/attack_path
+[OK] Attack path summary saved to results/attack_path/attack_path_summary.csv
+[OK] Detailed mapping saved to results/attack_path/attack_path_detailed_mapping.csv
+[OK] Files copied to evidence/12_attack_path_analysis

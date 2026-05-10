@@ -1,0 +1,9 @@
+endpoint,method,auth_user,http_status,notes
+/health,GET,none,200,gateway health check
+/gateway/routes,GET,none,200,route enumeration
+/products,GET,none,200,public products
+/products/private/alice,GET,alice,200,alice own object
+/products/private/bob,GET,alice,403,alice accessing bob object
+/admin/dashboard,GET,alice,200,alice accessing admin dashboard
+/admin/dashboard,GET,admin,200,admin accessing admin dashboard
+/internal/status,GET,none,200,internal endpoint visibility
